@@ -10,17 +10,17 @@ from cypress_ticket_scraper.util import season_year
 
 
 class Duration(Enum):
-    FULL_DAY = 3969
-    AFTERNOON = 3970
-    NIGHT_OWL = 4203
+    FULL_DAY = 30158
+    AFTERNOON = 30159
+    NIGHT_OWL = 30160
 
 
 class Age(Enum):
-    ADULT = 3964
-    YOUTH = 3965
-    CHILD = 3966
-    SKOOTER = 3967
-    SENIOR = 3968
+    ADULT = 30161
+    YOUTH = 30162
+    CHILD = 30163
+    SKOOTER = 30164
+    SENIOR = 30165
 
 
 TZ = timezone("Canada/Pacific")
@@ -44,7 +44,7 @@ def main():
     print(f"Today is {today_str}")
 
     # Idk Cypress site seems to always use this as the end date
-    end_date = season_year(today).replace(month=10, day=30)
+    end_date = season_year(today).replace(month=5, day=30)
     end_date_str = datetime.strftime(end_date, REQ_DATE_FMT)
 
     all_ok = True
@@ -54,8 +54,8 @@ def main():
         fname = f"{now_str}_cypress_tickets_{duration.name}_{age.name}.json"
 
         request_data = {
-            "ProductAttributeValueIds": [duration.value, age.value],
-            "ProductId": 214,
+            "ProductAttributeValueIds": [age.value, duration.value],
+            "ProductId": 1121,
             "StartDate": today_str,
             "EndDate": end_date_str,
         }
