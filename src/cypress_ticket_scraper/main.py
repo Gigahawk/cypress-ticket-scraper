@@ -1,10 +1,10 @@
 import itertools
+import json
 from datetime import datetime
 from enum import Enum
-import json
 
-from pytz import timezone
 import requests
+from pytz import timezone
 
 from cypress_ticket_scraper.util import season_year
 

@@ -9,7 +9,7 @@ dev = ["pytest>=8.3.3,<9"]
 name = "cypress-ticket-scraper"
 version = "0.1.0"
 description = ""
-authors = [{name = "Jasper Chan", email = "jasperchan515@gmail.com"}]
+authors = [{ name = "Jasper Chan", email = "jasperchan515@gmail.com" }]
 requires-python = ">=3.12,<4"
 readme = "README.md"
 dependencies = ["requests>=2.32.3,<3", "pytz>=2024.2,<2025"]

@@ -14,7 +14,7 @@ def season_year(dt: datetime) -> datetime:
     elif dt <= season_end:
         target_year = dt.year
     else:
-        raise Exception(f"Unknown error for date {dt}")
+        raise RuntimeError(f"Unknown error for date {dt}")
     return dt.replace(
         year=target_year, month=1, day=1, hour=0, minute=0, second=0, microsecond=0
     )

@@ -1,6 +1,7 @@
 from datetime import datetime
-from cypress_ticket_scraper.util import season_year
+
 from cypress_ticket_scraper.main import TZ
+from cypress_ticket_scraper.util import season_year
 
 
 def test_season_year():
